@@ -96,6 +96,21 @@ nav a:hover::after,nav a.active::after{width:100%}
 form{display:grid;gap:20px}
 .field{position:relative}
 .field input,.field textarea{width:100%;background:none;border:0;border-bottom:1px solid rgba(217,188,124,.35);color:var(--ivory);font:inherit;padding:16px 0 8px}
+<div class="hero-orbit" id="heroOrbit">
+  <div class="ring ring-outer"></div>
+  <div class="ring ring-mid"></div>
+  <div class="ring ring-inner"></div>
+  <span class="orbit-dot"></span>
+
+  <div class="orbit-card" id="orbitCard">
+    <img id="orbitImg" src="" alt="منتج مميز">
+    <div class="orbit-info">
+      <h4 id="orbitTitle">اسم المنتج</h4>
+      <span id="orbitPrice">0 دج</span>
+    </div>
+  </div>
+</div>
+ <div class="tools">
 .field textarea{min-height:100px;resize:vertical}
 .field label{position:absolute;right:0;top:16px;color:var(--mute);pointer-events:none;transition:.3s}
 .field input:focus,.field textarea:focus{outline:0;border-color:var(--gold)}
